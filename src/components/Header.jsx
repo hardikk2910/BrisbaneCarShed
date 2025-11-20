@@ -16,20 +16,25 @@ const Header = () => {
 
   return (
     <header className="bg-white shadow-lg sticky top-0 z-50">
-      <div className="container mx-auto px-4 py-4">
+      <div className="container mx-auto px-4 py-3">
         <div className="flex justify-between items-center">
-          {/* Logo */}
-          <Link to="/" className="flex items-center space-x-3 animate-fade-in">
+          {/* Big Dynamic Logo */}
+          <Link
+            to="/"
+            className="flex items-center space-x-4 animate-fade-in hover:scale-105 transition-transform duration-300"
+          >
             <img
-              src="/logo-sm.svg"
+              src="/logo.svg"
               alt="Brisbane Car Sheds"
-              className="w-10 h-10"
+              className="h-24 w-auto"
             />
-            <div>
-              <div className="text-xl font-bold text-gray-800">
+            <div className="flex flex-col">
+              <div className="text-2xl font-bold text-gray-800">
                 Brisbane Car Sheds
               </div>
-              <div className="text-xs text-gray-500">Quality Used Cars</div>
+              <div className="text-sm text-orange-600 font-semibold">
+                Quality Used Cars
+              </div>
             </div>
           </Link>
 

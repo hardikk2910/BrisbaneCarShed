@@ -1,24 +1,38 @@
 const Footer = () => {
   return (
-    <footer className="metallic-bg text-white py-12 border-t border-orange-500">
+    <footer className="bg-gray-800 text-white py-12">
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-          {/* Company Info */}
+          {/* Company Info with Dynamic Logo */}
           <div className="animate-fade-in">
             <div className="flex items-center space-x-3 mb-4">
-              <div className="w-10 h-10 metallic-gradient rounded-full flex items-center justify-center border border-orange-500">
-                <span className="text-orange-400 font-bold text-sm">BCS</span>
+              <img
+                src="/logo-sm.svg"
+                alt="Brisbane Car Sheds"
+                className="h-16 w-auto"
+              />
+              <div>
+                <h3 className="text-xl font-bold">Brisbane Car Sheds</h3>
+                <p className="text-orange-400 text-sm">Quality Used Cars</p>
               </div>
-              <h3 className="text-2xl font-bold">Brisbane Car Sheds</h3>
             </div>
             <p className="text-gray-300 mb-4">
               Your trusted used car dealership in Brisbane with over 20 years of
               experience.
             </p>
             <div className="text-gray-300 space-y-1">
-              <p>🏢 2B Secam St Mansfield QLD 4122</p>
-              <p>📞 (07) 3216 4477</p>
-              <p>📧 info@brisbanecarshed.com.au</p>
+              <p className="flex items-center">
+                <span className="mr-2">🏢</span>
+                123 Smith Street, Brisbane QLD 4000
+              </p>
+              <p className="flex items-center">
+                <span className="mr-2">📞</span>
+                (07) 3216 4477
+              </p>
+              <p className="flex items-center">
+                <span className="mr-2">📧</span>
+                info@brisbanecarshed.com.au
+              </p>
             </div>
           </div>
 
@@ -41,7 +55,7 @@ const Footer = () => {
                   href="/cars"
                   className="text-gray-300 hover:text-orange-400 transition-colors"
                 >
-                  Used Cars
+                  Browse Cars
                 </a>
               </li>
               <li>
@@ -58,6 +72,14 @@ const Footer = () => {
                   className="text-gray-300 hover:text-orange-400 transition-colors"
                 >
                   Finance
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/pre-approved"
+                  className="text-gray-300 hover:text-orange-400 transition-colors"
+                >
+                  Get Pre-Approved
                 </a>
               </li>
               <li>
