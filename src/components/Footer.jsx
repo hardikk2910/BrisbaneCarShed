@@ -23,7 +23,7 @@ const Footer = () => {
             <div className="text-gray-300 space-y-1">
               <p className="flex items-center">
                 <span className="mr-2">🏢</span>
-                123 Smith Street, Brisbane QLD 4000
+                2B Secam St Mansfield QLD 4122
               </p>
               <p className="flex items-center">
                 <span className="mr-2">📞</span>
